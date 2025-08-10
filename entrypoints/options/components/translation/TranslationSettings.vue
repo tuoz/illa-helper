@@ -411,6 +411,9 @@
                 <SelectItem value="deepseek">
                   {{ $t('translationSettings.deepseek') }}
                 </SelectItem>
+                <SelectItem value="qwen">
+                  {{ $t('translationSettings.qwen') }}
+                </SelectItem>
                 <SelectItem value="silicon-flow">
                   {{ $t('translationSettings.siliconFlow') }}
                 </SelectItem>
@@ -853,6 +856,11 @@ const providerConfigs = {
     name: 'DeepSeek',
     apiEndpoint: 'https://api.deepseek.com/v1/chat/completions',
     defaultModel: 'deepseek-chat',
+  },
+  qwen: {
+    name: 'Qwen',
+    apiEndpoint: 'https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions',
+    defaultModel: 'qwen-turbo',
   },
   'silicon-flow': {
     name: 'Silicon Flow',

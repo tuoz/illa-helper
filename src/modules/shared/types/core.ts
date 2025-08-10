@@ -79,6 +79,7 @@ export enum TranslationPosition {
 export enum TranslationProvider {
   OpenAI = 'OpenAI',
   DeepSeek = 'DeepSeek',
+  Qwen = 'Qwen',
   SiliconFlow = 'SiliconFlow',
   GoogleGemini = 'GoogleGemini',
   ProxyGemini = 'ProxyGemini',

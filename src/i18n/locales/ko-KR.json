@@ -307,6 +307,7 @@
     "selectServiceProvider": "서비스 제공업체 선택",
     "openai": "OpenAI",
     "deepseek": "DeepSeek",
+    "qwen": "Qwen",
     "siliconFlow": "Silicon Flow",
     "googleGemini": "Google Gemini",
     "proxyGemini": "Proxy-Gemini",

@@ -25,6 +25,7 @@ export class ApiServiceFactory {
 
       case TranslationProvider.OpenAI:
       case TranslationProvider.DeepSeek:
+      case TranslationProvider.Qwen:
       case TranslationProvider.SiliconFlow:
       default:
         return new OpenAIProvider(config);
@@ -40,6 +41,7 @@ export class ApiServiceFactory {
       TranslationProvider.GoogleGemini,
       TranslationProvider.ProxyGemini,
       TranslationProvider.DeepSeek,
+      TranslationProvider.Qwen,
       TranslationProvider.SiliconFlow,
     ];
   }
